@@ -6,7 +6,7 @@ toolchain go1.26.12
 
 require (
 	github.com/Shopify/toxiproxy/v2 v2.12.0
-	github.com/gopolis/clepsydra v0.2.0
+	github.com/gopolis/clepsydra v0.3.0
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/redis v0.45.0

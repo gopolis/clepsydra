@@ -10,7 +10,7 @@ require (
 	github.com/gopolis/clepsydra/grpcgate v0.2.1
 	github.com/gopolis/clepsydra/redisstore v0.2.1
 	github.com/redis/go-redis/v9 v9.24.1
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
